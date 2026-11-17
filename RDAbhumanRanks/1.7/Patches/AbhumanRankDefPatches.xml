@@ -8,4 +8,20 @@
             </li>
     </value>
   </Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/Core40k.RankDef[defName="Seg_COTO_TechAcolytum"]/requirements</xpath>
+		<value>
+            <li Class="Core40k.PawnRequirement_IncompatibleRanks">
+                <ranks><li>Seg_WOTV_Navigator</li></ranks>
+            </li>
+		</value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/Core40k.RankDef[defName="Seg_COTO_TechMilita"]/requirements</xpath>
+		<value>
+            <li Class="Core40k.PawnRequirement_IncompatibleRanks">
+                <ranks><li>Seg_WOTV_Navigator</li></ranks>
+            </li>
+		</value>
+  </Operation>
 </Patch>
