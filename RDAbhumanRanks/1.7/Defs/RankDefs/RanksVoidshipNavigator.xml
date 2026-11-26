@@ -2,7 +2,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Navigator</defName>
         <label>Navigator</label>
-        <description>The ship's Navigator is a noble mutant, one of the few sanctioned by \nthe Imperial Creed, charged with guiding the voidship through the warp with the use of their third eye. The most skilled Navigators can find the shortest path through the Immaterium, and minimise the risk of attack \nby daemons or other beasts of the empyrean. Navigators are often \nseen as the most loyal member of a ship's crew due to their crucial role in warp travel and close working relationship with the captain.</description>
+        <description>The ship's Navigator is a noble mutant, one of the few sanctioned by the Imperial Creed, charged with guiding the voidship through the warp with the use of their third eye. The most skilled Navigators can find the shortest path through the Immaterium, /nand minimise the risk of attack by daemons or other beasts of the empyrean. Navigators are often seen as the most loyal member of a ship's crew due to their crucial role in warp travel \nand close working relationship with the captain.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Navigator</rankIconPath>
         <rankTier>8</rankTier>
         <requirements>

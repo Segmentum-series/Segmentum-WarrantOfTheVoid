@@ -2,7 +2,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_VoidshipMenial</defName>
         <label>Voidship Menial</label>
-        <description>Many Imperial ships are enclosed cities in the void, where thousands of people will be born, live, and die without ever seeing natural light or setting foot on a planet's surface. Often formed into clans, a lot of these menials have little to do with the operation of the ship itself, being more like the camp followers of an army on campaign. Many of them will have been pressganged into service from their home worlds or stations, and will spend the rest of their lives in the bowels of a ship.</description>
+        <description>Many Imperial ships are enclosed cities in the void, where thousands of people will be born, live, and die without ever seeing natural light or setting foot on a planet's surface. Often formed \ninto clans, a lot of these menials have little to do with the \noperation of the ship itself, being more like the camp followers of an army on campaign. Many of them will have been pressganged into service from their home worlds or stations, and will spend the rest of their lives in the bowels of a ship.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_VoidshipMenial</rankIconPath>
         <rankTier>1</rankTier>
         <requirements>
@@ -25,7 +25,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Voidsman</defName>
         <label>Voidsman</label>
-        <description>Crew members who have gained some experience in serving on board \na voidship are valued more highly than the masses of menials, but are \nstill essentially seen as replaceable raw materials by many of the \nsenior officers.</description>
+        <description>Crew members who have gained some experience in serving on \nboard a voidship are valued more highly than the masses of \nmenials, but are still essentially seen as replaceable raw materials by many of the senior officers.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Voidsman</rankIconPath>
         <rankTier>2</rankTier>
         <!-- <requiredAgeRange>(13, 99999)</requiredAgeRange> -->
@@ -40,7 +40,7 @@
       <Core40k.RankDef>
         <defName>Seg_WOTV_AbleVoidsman</defName>
         <label>Able Voidsman</label>
-        <description>Trained crew members, also known as ratings, perform the vast \nmajority of skilled tasks on board a voidship. They have proven \nthemselves trustworthy enough to operate sacred machinery (under \nsupervision) and form the bulk of the active crew on board.</description>
+        <description>Trained crew members, also known as ratings, perform the vast \nmajority of skilled tasks on board a voidship. They have proven \nthemselves trustworthy enough to operate sacred machinery (under supervision) and form the bulk of the active crew on board.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_AbleVoidsman</rankIconPath>
         <rankTier>3</rankTier>
         <requirements>
@@ -68,7 +68,7 @@
      <Core40k.RankDef>
         <defName>Seg_WOTV_Infernus</defName>
         <label>Infernus</label>
-        <description>While every voidsman tells tales of monsters in the black of space and the predation of the Archenemy, no foe is more feared than simple fire \non board the ship. The Inferni are expected to respond rapidly to \nextinguish fires before they can spread and cause the deaths of the entire crew, and this line of work produces hardy and steadfast \ncrewmen.</description>
+        <description>While every voidsman tells tales of monsters in the black of space and the predation of the Archenemy, no foe is more feared than simple fire on board the ship. The Inferni are expected to respond \nrapidly to extinguish fires before they can spread and cause the deaths of the entire crew, and this line of work produces hardy \nand steadfast crewmen.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Infernus</rankIconPath>
         <rankTier>3</rankTier>
         <requirements>
@@ -127,7 +127,7 @@
      <Core40k.RankDef>
         <defName>Seg_WOTV_DeckEnforcer</defName>
         <label>Deck Enforcer</label>
-        <description>Due to the rough conditions and poor treatment of menials aboard most voidships, a lot of shipmasters rely on the ship's enforcers to crack \ndown on dissent and disorder before it can become mutiny or worse.</description>
+        <description>Due to the rough conditions and poor treatment of menials \naboard most voidships, a lot of shipmasters rely on the ship's enforcers to crack down on dissent and disorder before it can become mutiny or worse.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_DeckEnforcer</rankIconPath>
         <rankTier>3</rankTier>
         <requirements>
@@ -153,7 +153,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Foreman</defName>
         <label>Foreman</label>
-        <description>The most experienced and trusted ratings are promoted to the rank of foreman and given responsibility for groups of workers who perform specific tasks on board the voidship. Foremen are sometimes chiefs of voidship clans, with the position being inherited by their children rather than assigned by ranking officer.</description>
+        <description>The most experienced and trusted ratings are promoted to the rank of foreman and given responsibility for groups of workers \nwho perform specific tasks on board the voidship. Foremen are sometimes chiefs of voidship clans, with the position being inherited by their children rather than assigned by ranking officer.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Foreman</rankIconPath>
         <colonyLimitOfRank>(3, 0)</colonyLimitOfRank>
         <rankTier>4</rankTier>
@@ -184,7 +184,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_InfernusMaster</defName>
         <label>Infernus Master</label>
-        <description>The Infernus Master is in charge of the damage control teams on board the voidship, and although they are rarely considered to be on the same exalted social level as the soft-handed bridge officers, they command a measure of respect nonetheless.</description>
+        <description>The Infernus Master is in charge of the damage control teams on board the voidship, and although they are rarely considered to be on the same exalted social level as the soft-handed bridge \nofficers, they command a measure of respect nonetheless.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_InfernusMaster</rankIconPath>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
         <rankTier>4</rankTier>
@@ -261,7 +261,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_EnforcerOfficer</defName>
         <label>Enforcer Officer</label>
-        <description>The most effective enforcers are promoted to positions of command \nand given responsibility for keeping order in a whole compartment or segment of a deck. The position can attract sadists, but even the more duty-minded enforcers often take satisfaction from the physical \nexecution of their duties.</description>
+        <description>The most effective enforcers are promoted to positions of command and given responsibility for keeping order in a whole compartment or segment of a deck. The position can attract sadists, but even the more duty-minded enforcers often take satisfaction from the physical execution of their duties.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_EnforcerOfficer</rankIconPath>
         <rankTier>4</rankTier>
         <requirements>
@@ -300,7 +300,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Armsman</defName>
         <label>Armsman</label>
-        <description>Any ship plying the void needs an armed contingent aboard to protect against piracy, xenos attack, or heretics. The ship's armsmen are \ntrained and equipped to fight any threats the voidship may face.</description>
+        <description>Any ship plying the void needs an armed contingent aboard to protect against piracy, xenos attack, or heretics. The ship's armsmen are trained and equipped to fight any threats the \nvoidship may face.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Armsman</rankIconPath>
         <rankTier>4</rankTier>
         <requirements>
@@ -335,7 +335,7 @@
      <Core40k.RankDef>
         <defName>Seg_WOTV_VoidBreacher</defName>
         <label>Void Breacher</label>
-        <description>If a shipmaster expects to perform any boarding actions or similar, then training and equipping void breachers is a smart idea. These soldiers \nare expected to be able to breach hulls, break through entrenched \ndefenders on a ship or station, and engage in close quarters combat, \ncreating openings for other squads to follow up behind them.</description>
+        <description>If a shipmaster expects to perform any boarding actions or similar, then training and equipping void breachers is a smart idea. These soldiers are expected to be able to breach hulls, break through entrenched defenders on a ship or station, and engage in close quarters combat, creating openings for other squads to follow up behind them.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_VoidBreacher</rankIconPath>
         <rankTier>4</rankTier>
         <requirements>
@@ -396,7 +396,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Chirurgeon</defName>
         <label>Chirurgeon</label>
-        <description>Chirurgeons are qualified surgical experts and are often trusted to fit augmetic implants to crew members who need them. On the larger \nships, only the most 'useful' crew members tend to be granted the privilege of augmetics, while menials are expected to manage with \ncrude prosthetics at best.</description>
+        <description>Chirurgeons are qualified surgical experts and are often trusted to fit augmetic implants to crew members who need them. On the larger ships, only the most 'useful' crew members tend to be granted the privilege of augmetics, while menials are expected to manage with crude prosthetics at best.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Chirurgeon</rankIconPath>
         <rankTier>5</rankTier>
         <requirements>
@@ -423,7 +423,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_Quartermaster</defName>
         <label>Quartermaster</label>
-        <description>The ship's quartermaster is possibly the most important person on \nboard, for without them the ship's crew would starve and even the most \nskilled enginarium clan would soon run out of spare parts to enact \nrepairs. Quartermasters often dedicate themselves to finding every possible trick and loophole in securing the most effective technology \nand equipment the Imperium has to offer for the ship they serve on.</description>
+        <description>The ship's quartermaster is possibly the most important person \non board, for without them the ship's crew would starve and \neven the most skilled enginarium clan would soon run out of \nspare parts to enact repairs. Quartermasters often dedicate \nthemselves to finding every possible trick and loophole in \nsecuring the most effective technology and equipment the Imperium has to offer for the ship they serve on.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Quartermaster</rankIconPath>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
         <rankTier>6</rankTier>
@@ -460,7 +460,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_MasterHelmsman</defName>
         <label>Master Helmsman</label>
-        <description>The master helmsman is responsible for directing the movement of the ship in realspace, and is required to understand the dynamics and forces of celestial bodies and how their gravity affects the voidship. The most skillful helmsmen can dance millions of tons of metal through vacuum \nlike an Old Terran hummingbird darting around a flower.</description>
+        <description>The master helmsman is responsible for directing the movement \nof the ship in realspace, and is required to understand the \ndynamics and forces of celestial bodies and how their gravity affects the voidship. The most skillful helmsmen can dance millions of tons of metal through vacuum like an Old Terran hummingbird darting around a flower.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_MasterHelmsman</rankIconPath>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
         <rankTier>6</rankTier>
@@ -492,7 +492,7 @@
      <Core40k.RankDef>
         <defName>Seg_WOTV_Voxmaster</defName>
         <label>Voxmaster</label>
-        <description>The ship's voxmaster is in charge of all shipboard communications as well as vox channels with other ships, stations, or facilities on-planet. Even the ship's astropaths will report warp-borne interstellar communications to the Voxmaster to pass on to the ship's commander.</description>
+        <description>The ship's voxmaster is in charge of all shipboard \ncommunications as well as vox channels with other ships, stations, or facilities on-planet. Even the ship's astropaths will report warp-borne interstellar communications to the Voxmaster to pass on to the ship's commander.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Voxmaster</rankIconPath>
         <rankTier>6</rankTier>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
@@ -521,7 +521,7 @@
      <Core40k.RankDef>
         <defName>Seg_WOTV_Shipmaster</defName>
         <label>Shipmaster</label>
-        <description>The Shipmaster is in command of the day to day operations of a voidship, issuing orders to subordinate officers to have their every command carried out, unless countermanded by a higher noble or \nsenior naval officer.</description>
+        <description>The Shipmaster is in command of the day to day operations of a voidship, issuing orders to subordinate officers to have their every command carried out, unless countermanded by a higher noble \nor senior naval officer.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_Shipmaster</rankIconPath>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
         <rankTier>7</rankTier>
@@ -552,7 +552,7 @@
     <Core40k.RankDef>
         <defName>Seg_WOTV_LordCaptain</defName>
         <label>Lord Captain</label>
-        <description>Lord Captain is a title given to a Rogue Trader in command of their own voidship. For their crew and sworn vassals, the Lord Captain's word is law no matter where they are. Many a Rogue Trader likes to adopt a swashbuckling style and sees themselves as a duellist or otherwise impressive combatant.</description>
+        <description>Lord Captain is a title given to a Rogue Trader in command of their own voidship. For their crew and sworn vassals, the Lord \nCaptain's word is law no matter where they are. Many a Rogue Trader likes to adopt a swashbuckling style and sees themselves as a duellist or otherwise impressive combatant.</description>
         <rankIconPath>UI/Ranks/VoidshipCrew/Seg_WOTV_LordCaptain</rankIconPath>
         <colonyLimitOfRank>(1, 0)</colonyLimitOfRank>
         <rankTier>7</rankTier>
