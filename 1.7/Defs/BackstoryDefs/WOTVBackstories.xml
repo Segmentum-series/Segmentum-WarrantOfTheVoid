@@ -410,6 +410,38 @@
     <bodyTypeFemale>Female</bodyTypeFemale>
   </BackstoryDef>
 
+  <BackstoryDef>
+    <slot>Adulthood</slot>
+    <title>Militarum artilleryman</title>
+	<titleFemale>Militarum artillerywoman</titleFemale>
+    <defName>Seg_WOTV_MilitarumArtillerist</defName>
+    <titleShort>artillerist</titleShort>
+    <baseDesc>[PAWN_nameDef] was conscripted into the Astra Militarum and trained in the use of lasgun and bayonet, but also showed aptitude for calculations and cannon operation, leading to a stint in regimental artillery. [PAWN_pronoun] has seen combat in several large-scale battles, although mostly from far enough away not to have to look the enemy in the eye.</baseDesc>
+    <spawnCategories>
+      <li>SegWOTV_ArmsmanBackstories</li>
+      <li>SegWOTV_RetinueBackstories</li>
+	  <li>SegGG_CultistBackstories</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+    <workDisables>
+      <li>None</li>
+    </workDisables>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Melee>1</Melee>
+      <Artistic>-2</Artistic>
+	  <Intellectual>2</Intellectual>
+    </skillGains>
+    <disallowedTraits>
+      <Greedy />
+	  <Gourmand />
+    </disallowedTraits>
+    <bodyTypeMale>Male</bodyTypeMale>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+  </BackstoryDef>
 
   <BackstoryDef>
     <slot>Adulthood</slot>
@@ -971,7 +1003,6 @@
     <baseDesc>[PAWN_nameDef] was a menial of the Departmento Munitorum, responsible for minor tasks in the logistics and support of the Astra Militarum. [PAWN_possessive] life was dominated by bulk cooking of Militarum rations, scrubbing floors, and running message slips back and forth between [PAWN_possessive] superiors. [PAWN_pronoun] became used to functioning with very little sleep and working as fast as [PAWN_pronoun] could to get through the day.</baseDesc>
     <spawnCategories>
       <li>SegWOTV_ArmsmanBackstories</li>
-	  <li>SegWOTV_RetinueBackstories</li>
 	  <li>SegWOTV_WorkerBackstories</li>
     </spawnCategories>
     <requiredWorkTags>
@@ -992,6 +1023,32 @@
     <bodyTypeFemale>Thin</bodyTypeFemale>
   </BackstoryDef>
 
+  <BackstoryDef>
+    <slot>Adulthood</slot>
+    <title>Munitorum driver</title>
+    <defName>Seg_WOTV_MunitorumDriver</defName>
+    <titleShort>menial</titleShort>
+    <baseDesc>[PAWN_nameDef] was assigned to the Departmento Munitorum, driving logistics vehicles in support of the Astra Militarum. [PAWN_possessive] days were long and made up of sitting alert in the cab of a cargo-8, Taurox, or artillery tractor, following supply convoys or making solo runs back and forth ad nauseam. [PAWN_pronoun] also learned who to bribe or smooth-talk to grease the wheels, metaphorically and literally.</baseDesc>
+    <spawnCategories>
+	  <li>SegWOTV_WorkerBackstories</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+    <workDisables>
+	  <li>Caring</li>
+    </workDisables>
+    <skillGains>
+	  <Intellectual>1</Intellectual>
+	  <Social>3</Social>
+    </skillGains>
+	<forcedTraits>
+	  <QuickSleeper />
+	</forcedTraits>
+    <bodyTypeMale>Male</bodyTypeMale>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+  </BackstoryDef>
+  
   <BackstoryDef>
     <slot>Adulthood</slot>
     <title>servant</title>
@@ -1561,6 +1618,44 @@
     <bodyTypeFemale>Female</bodyTypeFemale>
   </BackstoryDef>  
 
+  <BackstoryDef>
+    <slot>Adulthood</slot>
+    <title>vermin culler</title>
+    <defName>Seg_WOTV_VerminCuller</defName>
+    <titleShort>culler</titleShort>
+    <baseDesc>With billions of humans living in a hive city's close quarters, keeping pests and vermin under control was paramount, and [PAWN_nameDef] was one among hundreds of thousands occupied full-time in detecting, tracking, and killing the hive's fauna. [PAWN_possessive] occupation, vital though it was, did not endear him to many. {PAWN_pronoun] did learn how to supplement [PAWN_possessive] rations with the 'game' [PAWN_pronoun] hunted, however.</baseDesc>
+    <spawnCategories>
+      <li>SegWOTV_WorkerBackstories</li>
+      <li>SegWOTV_PirateBackstories</li>
+	  <li>Pirate</li>
+	  <li>Offworld</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+      <li>Animals</li>
+      <li>Cooking</li>
+    </requiredWorkTags>
+    <skillGains>
+	  <Shooting>1</Shooting>
+	  <Melee>1</Melee>
+	  <Animals>2</Animals>
+	  <Cooking>2</Cooking>
+	  <Social>-3</Social>
+    </skillGains>
+    <workDisables>
+      <li>Artistic</li>
+    </workDisables>
+    <disallowedTraits>
+      <Recluse MayRequire="Ludeon.RimWorld.Biotech"/>
+    </disallowedTraits>
+    <forcedTraits>
+	  <Nimble />
+	  <Undergrounder />
+    </forcedTraits>
+    <bodyTypeMale>Male</bodyTypeMale>
+    <bodyTypeFemale>Thin</bodyTypeFemale>
+  </BackstoryDef>
+  
   <BackstoryDef>
     <slot>Adulthood</slot>
     <title>Administratum clerk</title>
