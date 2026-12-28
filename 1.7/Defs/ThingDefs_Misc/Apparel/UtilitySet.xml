@@ -106,14 +106,7 @@
 				<decorativeType>Head</decorativeType>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+		
 		<thingCategories Inherit="False">
 			<li>Seg_ImperiumWorkGear</li>
 		</thingCategories>
@@ -190,13 +183,7 @@
 				<colorMaskAmount>1</colorMaskAmount>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+		
 		<thingCategories Inherit="False">
 			<li>Seg_ImperiumWorkGear</li>
 		</thingCategories>
@@ -275,13 +262,7 @@
 				<colorMaskAmount>1</colorMaskAmount>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+		
 		<thingCategories Inherit="False">
 			<li>Seg_ImperiumWorkGear</li>
 		</thingCategories>

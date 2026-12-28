@@ -78,14 +78,7 @@
 			</li> 
 		</comps>
 
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
-	</ThingDef>
+		
 
 
 <!--Bodyguard Uniform-->
@@ -161,13 +154,7 @@
 				<colorMaskAmount>1</colorMaskAmount>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+		
 	</ThingDef>
 
 <!--Bodyguard jacket-->
@@ -239,20 +226,6 @@
 				<Crafting>9</Crafting>
 			</skillRequirements>
 		</recipeMaker>
-
-		<!-- <comps>
-			<li Class="Core40k.CompProperties_Decorative">
-				<decorativeType>Body</decorativeType>
-			</li>
-		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions> -->
 	</ThingDef>
 
 </Defs>
