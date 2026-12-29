@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/Genes40k.ChapterRankDef[defName="BEWH_AstartesRankNeophyte"]/requirements</xpath>
+		<value>
+            <li Class="Core40k.PawnRequirement_IncompatibleRanks">
+                <ranks><li>Seg_WOTV_VoidshipMenial</li></ranks>
+            </li>
+		</value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+		<xpath>Defs/Core40k.RankDef[defName="BEWH_ThunderWarriorRankInitiate"]/requirements</xpath>
+		<value>
+            <li Class="Core40k.PawnRequirement_IncompatibleRanks">
+                <ranks><li>Seg_WOTV_VoidshipMenial</li></ranks>
+            </li>
+		</value>
+  </Operation>
+  
+</Patch>
